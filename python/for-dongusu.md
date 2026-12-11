@@ -1,4 +1,4 @@
-# Python'da for Döngüsü
+# Python'da for Döngüsü 
 
 ## Nerede karşılaştım?
 Programlama dersinde liste elemanlarını tek tek ekrana yazdırmaya çalışırken tekrarlayan işlemler yerine döngü kullanmam gerektiğini fark ettim ve bu konuyla karşılaştım.
